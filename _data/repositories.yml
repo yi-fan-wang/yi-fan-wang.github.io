@@ -1,12 +1,8 @@
 github_users:
-  - torvalds
-  - alshedivat
+  - yi-fan-wang
 
 github_repos:
-  - alshedivat/al-folio
-  - twbs/bootstrap
-  - jekyll/jekyll
-  - jquery/jquery
-  - FortAwesome/Font-Awesome
-  - jpswalsh/academicons
-  - mathjax/MathJax
+  - yi-fan-wang/TestingGR_with_Gravwaves
+  - yi-fan-wang/Gwaveform-tools
+  - yi-fan-wang/pycbc-plugin-seobnr
+  - yi-fan-wang/whugwnotes 
