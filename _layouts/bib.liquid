@@ -8,6 +8,7 @@
           <img class="preview z-depth-1 rounded" src="{{ entry.preview }}">
         {% else %}
           {% assign entry_path = entry.preview | prepend: '/assets/img/publication_preview/' %}
+          {% if entry.figurepage %}<a href="https://arxiv.org/pdf/{{ entry.arxiv }}#page={{ entry.figurepage }}" target="_blank" rel="noopener">{% endif %}
           {%
             include figure.liquid
             path=entry_path
@@ -16,6 +17,7 @@
             zoomable=false
             alt=entry.preview
           %}
+          {% if entry.figurepage %}</a>{% endif %}
         {% endif %}
       {% elsif entry.abbr %}
         {% if site.data.venues[entry.abbr] %}

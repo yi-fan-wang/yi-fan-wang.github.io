@@ -6,11 +6,12 @@ subtitle: #<a href='#'>Affiliations</a>. Address. Contacts. Moto. Etc.
 
 profile:
   align: right
-  image: Yifan-Wang.jpg
+  image: dr_yifan_wang.jpeg
   image_circular: true # crops the image to make it circular
   more_info: >
-    <p>Room 068,Am Mülenberg 1</p>
-    <p>Potsdam 14476, Germany</p>
+    <p>10 Yuanhua Road</p>
+    <p>Qixia District</p>
+    <p>Nanjing 210023, China</p>
 
 news: false # includes a list of news items
 latest_posts: false # includes a list of the newest posts
@@ -18,6 +19,8 @@ selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
 ---
 
-Hi/Hallo/你好！
+I am a Research Associate Professor at the <a href="https://english.pmo.cas.cn/">Purple Mountain Observatory</a>, <a href="https://english.cas.cn/">Chinese Academy of Sciences</a>.
 
-I'm a postdoc/junior scientist in the [Department of Astrophysical and Cosmological Relativity](https://www.aei.mpg.de/astro-cosmo-rel) of [Max Planck Institute for Gravitational Physics (Albert Einstein Institute)](https://www.aei.mpg.de).  This is my academic website. My research interests encompass the analysis and interpretation of data related to *gravitational waves* emitted by the merging of compact binary systems. I am particularly interested in exploring the implications of these observations for relativity and cosmology.
+I search for gravitational waves from merging black holes and neutron stars. I am particularly interested in black hole ringdown, the final stage of a merger when the newly formed black hole settles into equilibrium. I use these signals to test general relativity in the strong-field regime.
+
+My research also spans multimessenger astronomy. I combine gravitational-wave observations with electromagnetic signals, particularly gamma-ray bursts, to study the physics of compact binary mergers.
